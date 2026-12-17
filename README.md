@@ -111,13 +111,7 @@ More at [kashefimajiddev.com](https://kashefimajiddev.com/#projects).
 
 ### Latest Blog Posts
 
-<!-- BLOG-POST-LIST:START -->
-- [Mastering APIs: Connecting Applications the Smart Way](https://kashefimajiddev.com/blog/mastering-apis)
-- [Understanding Algorithms: The Backbone of Problem Solving](https://kashefimajiddev.com/blog/understanding-algorithms)
-- [Understanding Databases: From Basics to Best Practices](https://kashefimajiddev.com/blog/understanding-databases)
-- [Understanding SOLID Principles in Object-Oriented Design](https://kashefimajiddev.com/blog/solid-principles)
-- [What's New in Laravel 11](https://kashefimajiddev.com/blog/laravel-11-whats-new)
-<!-- BLOG-POST-LIST:END -->
+<!-- BLOG-POST-LIST:START -->- [Mastering APIs: Connecting Applications the Smart Way](https://kashefimajiddev.com/blog/mastering-apis)- [Understanding Algorithms: The Backbone of Problem Solving](https://kashefimajiddev.com/blog/understanding-algorithms)- [Understanding Databases: From Basics to Best Practices](https://kashefimajiddev.com/blog/understanding-databases)- [Understanding SOLID Principles in Object-Oriented Design](https://kashefimajiddev.com/blog/solid-principles)- [What’s New in Laravel 11](https://kashefimajiddev.com/blog/laravel-11-whats-new)<!-- BLOG-POST-LIST:END -->
 
 [Read all posts](https://kashefimajiddev.com/blog)
 
