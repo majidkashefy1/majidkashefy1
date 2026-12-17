@@ -8,9 +8,9 @@
 
 <div align="center">
 
-# Majid Kashefi
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=190&section=header&text=Majid%20Kashefi&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=32&desc=Full-Stack%20Developer%20%C2%B7%20Laravel%20%C2%B7%20Vue.js%20%C2%B7%20Nuxt.js&descAlignY=54&descSize=16" alt="Majid Kashefi — Full-Stack Developer · Laravel · Vue.js · Nuxt.js" width="100%" />
 
-**Full-Stack Developer · Laravel · Vue.js · Nuxt.js**
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&center=true&vCenter=true&width=560&lines=Full-Stack+Developer;Laravel+%C2%B7+Vue.js+%C2%B7+Nuxt.js;Clean+architecture+%C2%B7+CI%2FCD+%C2%B7+Docker" alt="Full-Stack Developer · Laravel · Vue.js · Nuxt.js" />
 
 I build scalable web applications with clean architecture and maintainable code.
 
@@ -63,6 +63,31 @@ When I'm not coding, I explore UI/UX design, learn about cloud architecture, and
 - **Frameworks and libraries** — Laravel · Vue.js · Nuxt.js · React · Tailwind CSS
 - **Databases and cache** — MySQL · PostgreSQL · Redis
 - **Tools** — Docker · Kubernetes · NGINX · GitHub Actions · Prometheus · Grafana · Git · Linux
+
+---
+
+### GitHub Stats
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=majidkashefy1&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub stats: commits, stars, pull requests, issues" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=majidkashefy1&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages by code size" />
+
+<img src="https://streak-stats.demolab.com?user=majidkashefy1&theme=tokyonight&hide_border=true" alt="Contribution streak: current, longest, total" />
+
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=majidkashefy1&theme=tokyonight" alt="Contribution graph and profile summary" />
+
+</div>
+
+---
+
+### Contribution Snake
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/majidkashefy1/majidkashefy1/output/snake.svg" alt="Snake animation moving over the contribution graph" />
+
+</div>
 
 ---
 
