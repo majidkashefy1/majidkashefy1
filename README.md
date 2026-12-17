@@ -97,13 +97,38 @@ When I'm not coding, I explore UI/UX design, learn about cloud architecture, and
 
 **More projects**
 
-| Project | What it does | Stack |
-| --- | --- | --- |
-| [deployment-skill](https://github.com/majidkashefy1/deployment-skill) | Agent skill that guides an AI agent through safe deploys on Debian servers over SSH: inventory, bootstrap, deploy, verify, rollback | Python |
-| [search-algorithms](https://github.com/majidkashefy1/search-algorithms) | Search and sort algorithms with a Flask REST API and Docker | Python, Flask |
-| [ci-cd-ha-demo](https://github.com/majidkashefy1/ci-cd-ha-demo) | High-availability CI/CD demo: GitHub Actions, Watchtower, NGINX, Prometheus, Grafana | Python, Docker |
-| [ab-testing-demo](https://github.com/majidkashefy1/ab-testing-demo) | A/B testing demo: NGINX splits traffic 50/50 between two Flask apps, with Grafana metrics | Python, NGINX |
-| [multi-fetch-benchmark](https://github.com/majidkashefy1/multi-fetch-benchmark) | Benchmark of crypto price fetch speed in PHP, Go, Python, Node.js and Rust, with a Chart.js dashboard | JavaScript, Go, Rust |
+<table>
+  <tr>
+    <th width="26%">Project</th>
+    <th width="54%">What it does</th>
+    <th width="20%">Stack</th>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/majidkashefy1/deployment-skill">deployment-skill</a></td>
+    <td>Agent skill that guides an AI agent through safe deploys on Debian servers over SSH: inventory, bootstrap, deploy, verify, rollback</td>
+    <td>Python</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/majidkashefy1/search-algorithms">search-algorithms</a></td>
+    <td>Search and sort algorithms with a Flask REST API and Docker</td>
+    <td>Python, Flask</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/majidkashefy1/ci-cd-ha-demo">ci-cd-ha-demo</a></td>
+    <td>High-availability CI/CD demo: GitHub Actions, Watchtower, NGINX, Prometheus, Grafana</td>
+    <td>Python, Docker</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/majidkashefy1/ab-testing-demo">ab-testing-demo</a></td>
+    <td>A/B testing demo: NGINX splits traffic 50/50 between two Flask apps, with Grafana metrics</td>
+    <td>Python, NGINX</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/majidkashefy1/multi-fetch-benchmark">multi-fetch-benchmark</a></td>
+    <td>Benchmark of crypto price fetch speed in PHP, Go, Python, Node.js and Rust, with a Chart.js dashboard</td>
+    <td>JavaScript, Go, Rust</td>
+  </tr>
+</table>
 
 More at [kashefimajiddev.com](https://kashefimajiddev.com/#projects).
 
