@@ -47,9 +47,9 @@ When I'm not coding, I enjoy exploring UI/UX design principles, learning about c
 
 ### Projects
 
-- [**Laravel + Vue Fullstack Template**](https://github.com/majidkashefy1/laravel-vue-template) — A clean, ready-to-use starter for scalable web apps.
-- [**Authentication System in Laravel 11**](https://github.com/majidkashefy1/laravel-auth-system) — Secure and modular authentication system.
-- [**Vue UI Components Library**](https://github.com/majidkashefy1/vue-components) — A reusable UI component library built with Vue 3 and Tailwind CSS.
+- [**Laravel Module Manager**](https://github.com/majidkashefy1/laravel-module-manager) — Laravel package to create, install, and manage modules, with an admin API and tests.
+- [**Auto CI/CD**](https://github.com/majidkashefy1/auto-ci-cd) — CI/CD platform with pull request checks, canary deploys on Kubernetes, automatic rollback, and a deploy panel.
+- [**Atomic CRM — Persian**](https://github.com/majidkashefy1/atomic-crm-persian) — Persian fork of Atomic CRM with right-to-left layout, built with React and Supabase.
 
 More at [kashefimajiddev.com](https://kashefimajiddev.com/#projects).
 
