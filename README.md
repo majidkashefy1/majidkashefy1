@@ -8,11 +8,11 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=180&section=header&text=Majid%20Kashefi&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer&descAlignY=60&descSize=18" alt="Majid Kashefi banner" width="100%" />
+# Majid Kashefi
 
-<a href="https://kashefimajiddev.com">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=620&lines=Full-Stack+Developer;Laravel+%C2%B7+Vue.js+%C2%B7+Nuxt.js;CI%2FCD+%C2%B7+Docker+%C2%B7+Kubernetes;I+build+scalable+web+applications" alt="Typing lines: Full-Stack Developer, Laravel, Vue.js, Nuxt.js, CI/CD, Docker, Kubernetes" />
-</a>
+**Full-Stack Developer · Laravel · Vue.js · Nuxt.js**
+
+I build scalable web applications with clean architecture and maintainable code.
 
 <p>
   <a href="https://kashefimajiddev.com"><img src="https://img.shields.io/badge/Website-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
@@ -22,9 +22,14 @@
 </p>
 
 <p>
-  <img src="https://komarev.com/ghpvc/?username=majidkashefy1&label=Profile%20views&color=0e75b6&style=flat-square" alt="Profile views" />
-  <img src="https://img.shields.io/github/followers/majidkashefy1?label=Followers&style=flat-square&color=0e75b6" alt="Followers" />
-  <img src="https://img.shields.io/badge/Location-Isfahan%2C%20Iran-2EA043?style=flat-square&logo=googlemaps&logoColor=white" alt="Location: Isfahan, Iran" />
+  <img src="https://img.shields.io/badge/Open%20to%20work-2EA043?style=for-the-badge" alt="Open to work" />
+  <img src="https://img.shields.io/badge/Location-Isfahan%2C%20Iran-0A66C2?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location: Isfahan, Iran" />
+</p>
+
+<p>
+  <img src="https://img.shields.io/github/followers/majidkashefy1?style=flat-square&logo=github&label=Followers&color=0e75b6" alt="GitHub followers" />
+  <img src="https://img.shields.io/github/stars/majidkashefy1?style=flat-square&logo=github&label=Total%20stars&color=0e75b6" alt="Total GitHub stars" />
+  <img src="https://img.shields.io/github/last-commit/majidkashefy1/laravel-module-manager?style=flat-square&logo=github&label=Last%20commit&color=0e75b6" alt="Last commit in laravel-module-manager" />
 </p>
 
 </div>
@@ -46,29 +51,18 @@ When I'm not coding, I explore UI/UX design, learn about cloud architecture, and
 ### What I Do
 
 - **Backend** — Laravel packages, REST APIs, modular apps, database design
-- **Frontend** — Vue.js, Nuxt.js, React, responsive and RTL layouts
+- **Frontend** — Vue.js, Nuxt.js, React, responsive and right-to-left layouts
 - **DevOps** — CI/CD pipelines, Docker images, Kubernetes deploys, NGINX
-- **Observability** — Prometheus, Grafana, Sentry, health checks and rollbacks
+- **Monitoring** — Prometheus, Grafana, Sentry, health checks and rollbacks
 
 ---
 
 ### Tech Stack
 
-<div align="center">
-
-**Languages**
-
-<img src="https://skillicons.dev/icons?i=php,js,ts,python,html,css" alt="Languages: PHP, JavaScript, TypeScript, Python, HTML, CSS" />
-
-**Frameworks and Libraries**
-
-<img src="https://skillicons.dev/icons?i=laravel,vue,nuxt,react,tailwind" alt="Frameworks: Laravel, Vue, Nuxt, React, Tailwind CSS" />
-
-**Data and Tools**
-
-<img src="https://skillicons.dev/icons?i=mysql,postgres,redis,docker,kubernetes,nginx,githubactions,grafana,prometheus,git,linux" alt="Tools: MySQL, PostgreSQL, Redis, Docker, Kubernetes, NGINX, GitHub Actions, Grafana, Prometheus, Git, Linux" />
-
-</div>
+- **Languages** — PHP · JavaScript · TypeScript · Python · HTML · CSS
+- **Frameworks and libraries** — Laravel · Vue.js · Nuxt.js · React · Tailwind CSS
+- **Databases and cache** — MySQL · PostgreSQL · Redis
+- **Tools** — Docker · Kubernetes · NGINX · GitHub Actions · Prometheus · Grafana · Git · Linux
 
 ---
 
@@ -115,21 +109,6 @@ More at [kashefimajiddev.com](https://kashefimajiddev.com/#projects).
 
 ---
 
-### GitHub Stats
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=majidkashefy1&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&rank_icon=github" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=majidkashefy1&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
-
-<img src="https://streak-stats.demolab.com?user=majidkashefy1&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=majidkashefy1&theme=tokyonight" alt="GitHub profile summary: commits, pull requests, issues and stars by month" width="100%" />
-
-</div>
-
----
-
 ### Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
@@ -147,8 +126,6 @@ More at [kashefimajiddev.com](https://kashefimajiddev.com/#projects).
 <div align="center">
 
 **Open to work and collaboration.** Write to me at [kashefymajid1992@gmail.com](mailto:kashefymajid1992@gmail.com).
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=100&section=footer" alt="" width="100%" />
 
 </div>
 
