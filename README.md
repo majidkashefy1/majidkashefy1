@@ -124,7 +124,7 @@ More at [kashefimajiddev.com](https://kashefimajiddev.com/#projects).
 
 <img src="https://streak-stats.demolab.com?user=majidkashefy1&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=majidkashefy1&theme=tokyo-night&hide_border=true&area=true" alt="Contribution activity graph" width="100%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=majidkashefy1&theme=tokyonight" alt="GitHub profile summary: commits, pull requests, issues and stars by month" width="100%" />
 
 </div>
 
