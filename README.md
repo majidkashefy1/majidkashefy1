@@ -99,9 +99,9 @@ When I'm not coding, I explore UI/UX design, learn about cloud architecture, and
 
 <table>
   <tr>
-    <th width="26%">Project</th>
-    <th width="54%">What it does</th>
-    <th width="20%">Stack</th>
+    <th width="34%">Project</th>
+    <th width="48%">What it does</th>
+    <th width="18%">Stack</th>
   </tr>
   <tr>
     <td><a href="https://github.com/majidkashefy1/deployment-skill">deployment-skill</a></td>
